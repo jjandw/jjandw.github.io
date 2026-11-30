@@ -1,82 +1,76 @@
 <!doctype html>
-<html lang="en" data-type="software">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="page-type" content="software">
-  <meta name="site-kind" content="software">
-  <meta name="theme-color" content="#192621">
-  <meta name="description" content="Junjie Wang’s personal notebook on retail software, evidence selection and keeping useful notes.">
-  <meta property="og:title" content="Junjie Wang — Projects and field notes">
-  <meta property="og:description" content="A coffee discount, a 250-word fact check and a notebook worth reopening.">
-  <meta property="og:image" content="https://jjandw.github.io/assets/coffee-counter.webp">
-  <title>Junjie Wang — Projects and field notes</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="main.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#243a34">
+<meta name="description" content="Junjie Wang, a data science student in Suzhou. Selected work in retail software, evidence-grounded AI, Dart, and the things I notice with a camera.">
+<meta property="og:title" content="Junjie Wang — Software, evidence, and a little light">
+<meta property="og:description" content="A personal collection of projects, questions and things worth noticing.">
+<meta property="og:image" content="https://jjandw.github.io/assets/suzhou-canal.webp">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jjandw.github.io/">
+<title>Junjie Wang — Software, evidence, and a little light</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#work">Skip to selected work</a>
-  <header class="mast">
-    <a class="signature" href="#home" aria-label="Junjie Wang, home">jw<span>.</span></a>
-    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#notes">Notes</a><a href="https://github.com/jjandw">GitHub ↗</a></nav>
-  </header>
-  <main>
-    <section class="hero" id="home" aria-labelledby="name" data-enter>
-      <img class="hero-art" src="assets/coffee-counter.webp" alt="Illustration from our CP Retail project showing a coffee counter and a takeaway cup with a discount sticker." fetchpriority="high" width="844" height="941">
-      <div class="wrap hero-inner">
-        <div class="intro">
-          <p class="byline">Personal notebook <span>/</span> @jjandw</p>
-          <h1 id="name">Junjie<br>Wang.</h1>
-          <p class="lead">I build tools for decisions people make every day. One of mine started with a cup of coffee.</p>
-        </div>
-        <div class="hero-foot"><a href="#work">Explore the coffee case <span aria-hidden="true">↓</span></a><span>CP Retail / project artwork</span></div>
-      </div>
-    </section>
-    <section class="work" id="work" aria-labelledby="work-title">
-      <div class="wrap">
-        <div class="folio"><span>Selected work</span><span>Team project / CP Retail</span></div>
-        <div class="spread">
-          <div class="story">
-            <h2 id="work-title">What does a coffee discount cost?</h2>
-            <p>Our team built CP Retail to help a shopkeeper decide who should get an offer. A discount can bring someone back. It also gives away part of the margin on every cup they buy.</p>
-            <p>In the demo, a shopkeeper can compare customer groups, review an offer and save the decision. Try the smaller example here to see what the discount does to one sale.</p>
-            <a class="text-link" href="https://github.com/jjandw/cp-retail">Read the project on GitHub ↗</a>
-          </div>
-          <div class="receipt" aria-labelledby="receipt-title">
-            <div class="receipt-top"><strong>CP Retail</strong><span>Example sale</span></div>
-            <h3 id="receipt-title">One Americano</h3>
-            <dl><div><dt>Menu price</dt><dd>¥20.00</dd></div><div><dt>Cost per cup</dt><dd>¥8.00</dd></div></dl>
-            <p class="discount" id="static-discount">Example discount <strong>10%</strong></p>
-            <div id="controls" hidden>
-              <label class="discount" for="discount">Try a discount <span id="rate">10%</span></label>
-              <input type="range" id="discount" min="0" max="70" step="1" value="10" aria-valuetext="10 percent">
-            </div>
-            <dl class="total"><div><dt>Margin per cup</dt><dd><output for="discount" id="margin">¥10.00</output></dd></div></dl>
-            <p class="fine">Illustrative prices. Margin is the discounted price less the cost of one cup, before overhead.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="notes" id="notes" aria-labelledby="notes-title">
-      <div class="wrap">
-        <div class="folio"><span>Field notes</span><span>Research &amp; practice</span></div>
-        <h2 id="notes-title">From my notebook.</h2>
-        <div class="entries">
-          <article><p class="byline">News verification</p>
-            <h3>Which facts earn their place in 250 words?</h3>
-            <p>In my news verification research, the report has a hard word limit. A second source repeating the first can take up the space I need to explain a contradiction.</p>
-            <details><summary>Read the research note</summary><p>On one set of development questions, I repeated the run three times. Some measures improved, but the overall gain was small. I stopped tuning on those questions. I wanted to know whether the choices held up on a different topic.</p></details>
-          </article>
-          <article><p class="byline">Working with Obsidian</p>
-            <h3>What makes a note worth keeping?</h3>
-            <p>I keep a source beside the claim it supports. When the same idea turns up in a second project, I give it a page of its own and link both projects back to it.</p>
-            <details><summary>Read the notebook note</summary><p>When two sources disagree, I keep both accounts with their dates and conditions. The next time I open the note, I can see exactly which part still needs checking.</p></details>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer class="wrap"><span>Junjie Wang</span><a href="https://github.com/jjandw">@jjandw on GitHub ↗</a><a href="#home">Back to top ↑</a></footer>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+<a class="signature" href="#home" aria-label="Junjie Wang, home"><span class="monogram" aria-hidden="true">jw</span><span>Junjie Wang<br><span lang="zh-CN">王俊杰</span></span></a>
+<p class="mast-location">Suzhou, China<br>Data science &amp; software</p>
+<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">About</a><a href="#outside">Outside</a><a href="#contact">Contact</a></nav>
+<a class="mast-github" href="https://github.com/jjandw">GitHub <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+<section class="hero" id="home" aria-labelledby="name">
+<img class="hero-art" src="assets/suzhou-canal.webp" alt="Lanterns, old rooftops and boats along a canal in Suzhou. Atmospheric photograph by Terence Zheng." width="687" height="1031" fetchpriority="high">
+<div class="hero-top"><p class="hero-title">A question.<br>A working idea.</p><div class="hero-intro"><p>I'm Junjie, a data science student who likes making software useful, AI more grounded, and time for a camera.</p><div class="hero-links"><a href="#work">Explore my projects</a><a href="#about">A little about me</a></div></div></div>
+<div class="hero-bottom"><div class="hero-caption"><span>A personal collection, always in progress.</span><a href="#work" aria-label="Scroll to selected projects">Scroll to explore <span aria-hidden="true">↓</span></a></div><h1 class="wordmark" id="name"><span class="sr-only">Junjie Wang</span><svg viewBox="0 0 1000 235" aria-hidden="true"><text x="-7" y="221" textLength="1014" lengthAdjust="spacingAndGlyphs">JUNJIE</text></svg></h1></div>
+</section>
+
+<section class="statement section-pad" id="about" aria-labelledby="about-title">
+<div class="section-label"><span>About me</span><span>Curiosity, put into practice</span></div>
+<h2 id="about-title">I follow a question.<br>Then I build <span class="inline-image"><img src="assets/coffee-counter.webp" alt="" width="844" height="941" loading="lazy"></span> something.</h2>
+<div class="statement-bottom"><p class="small-note">Data science undergraduate<br>Xi'an Jiaotong-Liverpool University<br>2024–2028, expected</p><div class="statement-copy"><p>A shop's next promotion. A claim buried in a news story. A tool that makes an API easier to explore. I like the space between a question and something I can actually test.</p><p>My work moves between Python, SQL, JavaScript, C++ and Dart. This is a collection of what I've been building and thinking about.</p></div></div>
+</section>
+
+<section class="selected section-pad" id="work" aria-labelledby="work-title">
+<div class="section-label"><span>Selected projects</span><a href="https://github.com/jjandw">More on GitHub <span aria-hidden="true">↗</span></a></div>
+<div class="section-heading"><h2 id="work-title">Ideas with<br>something behind them.</h2><p>Software, research and open-source exploration.<br>A few things from my desk.</p></div>
+<div class="project-grid">
+<article class="project retail-project">
+<a class="project-image coffee-image" href="https://github.com/jjandw/cp-retail" aria-label="Explore CP Retail on GitHub"><img src="assets/coffee-counter.webp" alt="Coffee counter illustration from our CP Retail team project." width="844" height="941" loading="lazy"><span class="image-link" aria-hidden="true">View repository ↗</span></a>
+<div class="project-caption"><h3>CP Retail</h3><span>Team project / 2026</span></div>
+<p>A decision assistant for small retailers: compare customer groups, explore a promotion and keep a record of the decision.</p><a class="text-link" href="#coffee-demo">Try a small pricing example</a>
+</article>
+<article class="project research-project">
+<a class="evidence-art project-image" href="#research-note" aria-label="Read my DRAGUN research note"><div class="paper-sheet"><span class="sheet-label">News trustworthiness / research</span><strong>250<span>words.</span></strong><div class="sheet-rule"></div><p>Which evidence<br>earns its place?</p><div class="evidence-strips" aria-hidden="true"><i></i><i></i><i></i><i></i></div><span class="sheet-foot">Selection. Attribution. Citation.</span></div><span class="image-link" aria-hidden="true">Read the note ↓</span></a>
+<div class="project-caption"><h3>Evidence before eloquence.</h3><span>Research / DRAGUN</span></div><p>Exploring how a news-trustworthiness report can select and explain useful evidence within a strict 250-word budget.</p><a class="text-link" href="#research-note">Read the research note</a>
+</article>
+<article class="project sdk-project"><div class="sdk-art" aria-hidden="true"><span>Open-source exploration</span><p>Dart<span class="sdk-slash">/</span>OpenAI</p><span class="sdk-caption">A fork, a codebase, a way to learn.</span></div><div class="sdk-copy"><div class="project-caption"><h3>Inside an SDK.</h3><span>Dart / Flutter</span></div><p>I keep a fork of <em>dart_openai</em> to explore API-client structure and integration. This is work with an existing open-source project.</p><div class="sdk-links"><a class="text-link" href="https://github.com/jjandw/dart_openai">My fork</a><a class="text-link" href="https://github.com/EAPTalk/dart_openai">Upstream repository</a></div></div></article>
+</div>
+</section>
+
+<section class="coffee-section section-pad" id="coffee-demo" aria-labelledby="demo-title">
+<div class="section-label"><span>A closer look / CP Retail</span><span>A small decision, made visible</span></div>
+<div class="demo-grid"><div class="demo-story"><h2 id="demo-title">What does a<br>discount cost?</h2><p>Promotions are easy to announce. Their trade-offs deserve a closer look. Move the discount to see what happens to the margin on one cup.</p><p class="small-note">An illustrative calculation inspired by the project.<br>It isn't a prediction of customer behaviour.</p><a class="text-link" href="https://github.com/jjandw/cp-retail">Explore the full project</a></div>
+<div class="receipt" aria-labelledby="receipt-title"><div class="receipt-top"><strong>CP Retail</strong><span>Example sale</span></div><h3 id="receipt-title">One Americano</h3><dl><div><dt>Menu price</dt><dd>¥20.00</dd></div><div><dt>Cost per cup</dt><dd>¥8.00</dd></div></dl><p class="discount" id="static-discount">Example discount <strong>10%</strong></p><div id="controls" hidden><label class="discount" for="discount">Try a discount <span id="rate">10%</span></label><input type="range" id="discount" min="0" max="70" step="1" value="10" aria-valuetext="10 percent"></div><dl class="total"><div><dt>Margin per cup</dt><dd><output for="discount" id="margin" aria-live="polite">¥10.00</output></dd></div></dl><p class="fine">Discounted price less cost, before overhead.<br>Illustrative prices in yuan.</p></div></div>
+</section>
+
+<section class="notes section-pad" id="notes" aria-labelledby="notes-title">
+<div class="section-label"><span>From the notebook</span><span>Research &amp; practice</span></div>
+<div class="notes-grid"><h2 id="notes-title">A little more<br>behind the work.</h2><div class="note-list">
+<details id="research-note"><summary><span>How much can 250 words hold?</span><span class="note-toggle" aria-hidden="true">+</span></summary><div class="note-body"><p>My DRAGUN work focuses on the report writer: with the article, retrieved evidence and investigative questions fixed, what should make it into a short, cited report?</p><p>I've explored evidence selection, Attribute First planning and sentence budgets. I check attribution, citations and length alongside evaluation scores. Results on a small development set don't establish general improvement.</p><p class="small-note">Ongoing research. No publication or benchmark victory claimed.</p></div></details>
+<details><summary><span>Learning from an existing system.</span><span class="note-toggle" aria-hidden="true">+</span></summary><div class="note-body"><p>During my summer 2026 software internship, I worked with an existing frontend and backend system and explored knowledge-base RAG: bringing documents into a system, retrieving useful passages and connecting answers to sources.</p><p>It made me pay more attention to the parts around a feature: debugging, reliability and leaving the next person enough context to continue.</p></div></details>
+<details><summary><span>A notebook I can return to.</span><span class="note-toggle" aria-hidden="true">+</span></summary><div class="note-body"><p>I use Obsidian to connect ideas across research and personal projects. I keep sources close to the claims they support, and keep conflicting accounts visible with their dates and conditions.</p><p>A useful note should help me understand a decision again after I've forgotten the conversation that led to it.</p></div></details>
+</div></div>
+</section>
+
+<section class="outside" id="outside" aria-labelledby="outside-title"><div class="outside-image"><img src="assets/suzhou-canal.webp" alt="A view of Suzhou's Shantang canal by Terence Zheng, used as an atmosphere image." width="687" height="1031" loading="lazy"><p class="photo-credit">Atmosphere image: <a href="https://unsplash.com/photos/boats-line-a-canal-in-a-historic-chinese-town-OynrYXwGo5g">Terence Zheng / Unsplash</a><br>Not a photograph from my own portfolio.</p></div><div class="outside-copy"><p class="small-note">Away from the keyboard</p><h2 id="outside-title">Chasing<br>the last light.</h2><p>I take my Nikon Z5II and 24–70mm f/4 S out for landscapes and urban nights. I'm learning to read the light, protect highlights and make more of a RAW file.</p><p>My first collection brought together Nanjing and Suzhou. Photography gives me another way to slow down and look closely.</p><span class="camera-detail">Nikon Z5II <span aria-hidden="true">/</span> NIKKOR Z 24–70mm f/4 S</span></div></section>
+
+<section class="contact section-pad" id="contact" aria-labelledby="contact-title"><div class="section-label"><span>Keep in touch</span><span>Suzhou, China</span></div><div class="contact-top"><h2 id="contact-title">Something worth<br>working on?</h2><div><p>I enjoy conversations about useful software, evidence-grounded AI and whatever you're building.</p><a class="contact-link" href="https://github.com/jjandw">Find me on GitHub <span aria-hidden="true">↗</span></a></div></div><footer><span>© 2026 Junjie Wang</span><a href="https://github.com/jjandw/jjandw.github.io">Website source</a><a href="#home">Back to top ↑</a></footer></section>
+</main>
 </body>
 </html>
