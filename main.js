@@ -24,3 +24,16 @@ document.querySelectorAll('a[href="#research-note"]').forEach(link => {
     document.querySelector('#research-note').open = true;
   });
 });
+
+// Start each project artwork once, when the reader actually reaches it.
+// The base style is visible, including when the observer is unavailable.
+if ('IntersectionObserver' in window) {
+  const arrivals = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('is-in-view');
+      arrivals.unobserve(entry.target);
+    }
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.project-image, .sdk-art').forEach(art => arrivals.observe(art));
+}

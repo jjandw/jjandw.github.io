@@ -43,5 +43,37 @@ nav { display:flex;align-items:start;justify-content:center;gap:clamp(18px,2.6vw
 .contact-top{grid-template-columns:1fr;gap:32px;margin:24px 0 45px;}.contact-top>div>p{font-size:16px;}.contact-link{font-size:20px;}footer{flex-wrap:wrap;font-size:10px;gap:12px 24px;}footer>span{width:100%;}
 }
 @media(max-width:370px) { nav{gap:11px;font-size:10px;}.signature>span:last-child{display:none;}.hero-top{padding-top:110px;}.hero-title{font-size:50px;}.project-caption{display:block;}.project-caption>span{text-align:left;max-width:none;}.paper-sheet strong{font-size:80px;}.paper-sheet{padding:20px;}.sdk-art>p{font-size:40px;} }
+.hero { overflow: hidden; }
+.wordmark { overflow: hidden; }
+
+/* The opening follows the canal into the name. Links stay visible and usable. */
+@keyframes canal-settle {
+  from { transform: scale(1.085); }
+  to { transform: scale(1); }
+}
+@keyframes name-rise {
+  from { transform: translateY(84%); }
+  to { transform: translateY(0); }
+}
+@keyframes artwork-arrive {
+  from { transform: translateY(24px); opacity: .72; }
+  to { transform: translateY(0); opacity: 1; }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  .hero-art { animation: canal-settle 1.55s cubic-bezier(.2,.65,.25,1) both; }
+  .wordmark svg { animation: name-rise 1s cubic-bezier(.2,.75,.25,1) .12s backwards; }
+  .project-image.is-in-view, .sdk-art.is-in-view {
+    animation: artwork-arrive .78s cubic-bezier(.19,.72,.24,1) backwards;
+  }
+  .coffee-image img, .paper-sheet {
+    transition: transform .5s cubic-bezier(.2,.7,.25,1);
+  }
+  .coffee-image:focus-visible img { transform: scale(1.045); }
+  .evidence-art:focus-visible .paper-sheet { transform: rotate(-1deg); }
+}
+@media screen and (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .coffee-image:hover img { transform: scale(1.045); }
+  .evidence-art:hover .paper-sheet { transform: rotate(-1deg); }
+}
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;} }
 @media print { .mast,.hero-links,.hero-caption,.skip{display:none;}.hero{height:320px;min-height:0;}.hero-top{padding-top:20px;}.wordmark svg{max-height:110px;}.section-pad{padding:30px;}.project-grid,.demo-grid,.notes-grid,.outside{display:block;}.project{break-inside:avoid;margin-bottom:25px;}.project-image{max-height:300px;}.research-project{padding-top:0;}.outside-image{height:300px;min-height:0;}.outside-copy{padding:30px;}.receipt{transform:none;} }
